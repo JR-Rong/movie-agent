@@ -1,0 +1,13 @@
+本集信息：
+- 集数：{{EP}}
+- 风格：{{STYLE}}
+- 节奏：{{PACE}}
+- 旁白占比：{{NARRATION_RATIO}}
+- 原声关键对话占比：{{KEEP_DIALOG_RATIO}}
+- 本集目标：{{GOAL}}
+- 结尾钩子：{{CLIFFHANGER}}
+
+本集 scenes（JSON）：
+{{EP_SCENES_JSON}}
+
+请输出 narration JSON 数组。

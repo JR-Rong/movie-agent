@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "movie-agent"
+version = "0.1.0"
+description = "Low-cost movie editing + narration agent (FFmpeg + Whisper + Piper + LLM)"
+requires-python = ">=3.10"
+dependencies = [
+  "python-dotenv==1.0.1",
+  "PyYAML==6.0.2",
+  "requests==2.32.3",
+  "tqdm==4.66.5",
+  "pydantic==2.9.2",
+  "pysrt==1.1.2",
+  "numpy==2.1.1",
+]
+
+[project.scripts]
+movie-agent = "src.main:main"
+
+[tool.setuptools]
+packages = ["src"]

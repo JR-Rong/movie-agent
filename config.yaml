@@ -1,0 +1,49 @@
+project:
+  language_out: "zh"
+  style: "剧情复述"
+  pace: "中"
+  keep_dialog_ratio: 0.25
+  narration_ratio: 0.70
+
+episode:
+  mode: "duration"
+  target_minutes: 10
+  count: 3
+
+llm:
+  planner_provider: "deepseek"
+  planner_model: "deepseek-chat"
+
+  writer_provider: "qwen"
+  writer_model: "qwen-plus"
+
+  scene_provider: "deepseek"
+  scene_model: "deepseek-chat"
+
+  temperature: 0.3
+  max_tokens: 4000
+
+# ASR（无字幕时生效）
+asr:
+  model_size: "small"     # 8C16G 推荐 small；更准可用 medium（更慢）
+
+# 翻译（把任意语言字幕翻译为中文）
+translate:
+  provider: "qwen"
+  model: "qwen-plus"
+
+subtitles:
+  enable_sync: false
+
+tts:
+  engine: "piper"
+  # 默认下载的中文音色路径/文件名（脚本会放到用户目录 voices 下）
+  voice: "zh_CN-huayan-medium.onnx"
+
+ffmpeg:
+  video_codec: "libx264"
+  crf: 20
+  preset: "veryfast"
+  audio_codec: "aac"
+  audio_bitrate: "192k"
+  bgm_duck_db: -14

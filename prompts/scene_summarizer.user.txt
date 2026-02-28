@@ -1,0 +1,4 @@
+输入字幕块如下（JSON）：
+{{SCENE_BLOCKS_JSON}}
+
+请按 system 约束输出结果 JSON。
